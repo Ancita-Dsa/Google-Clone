@@ -1,0 +1,54 @@
+/*the body have margin 8px default*/
+.main{
+    margin-top: 250px;
+}
+
+
+
+.logo-img{
+    display: block;
+    width: 400px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.searchbar-input{
+    width: 500px;
+    line-height: 24px; /* browser supported*/
+    display: block; /*stacks element on top of each other that means anything after the image will appear below the image because rest of the space has been BLOCKED*/
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left:30px;
+    padding-right: 30px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+}
+
+.buttons-wrapper{
+    display: flex;
+    justify-content: center;
+}
+
+.search-button{
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+
+    border: none;
+    border-radius: 4px;
+    color: #222222;
+    background-color: #dfe1e5;
+    font-size: 14px;
+
+}
+
